@@ -1,0 +1,41 @@
+{
+  "name": "family-ledger-weapp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "uni -p mp-weixin",
+    "build": "uni build -p mp-weixin",
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "dev:h5": "uni -p h5",
+    "build:h5": "uni build -p h5"
+  },
+  "uni-app": {
+    "scripts": {
+      "mp-weixin": {
+        "title": "微信小程序",
+        "env": {
+          "UNI_PLATFORM": "mp-weixin"
+        }
+      },
+      "h5": {
+        "title": "H5",
+        "env": {
+          "UNI_PLATFORM": "h5"
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "@dcloudio/uni-mp-weixin": "3.0.0-alpha-5000820260508001",
+    "vue": "3.4.21"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "3.4.31",
+    "@dcloudio/uni-app": "3.0.0-alpha-5000820260508001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-alpha-5000820260508001",
+    "sass": "^1.99.0",
+    "typescript": "5.8.3",
+    "vite": "5.2.8"
+  }
+}

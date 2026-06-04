@@ -1,0 +1,88 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "Home",
+        "navigationBarBackgroundColor": "#f4efe6",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/ledger/index",
+      "style": {
+        "navigationBarTitleText": "Ledger",
+        "navigationBarBackgroundColor": "#f4efe6",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/stats/index",
+      "style": {
+        "navigationBarTitleText": "Stats",
+        "navigationBarBackgroundColor": "#f4efe6",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "Profile",
+        "navigationBarBackgroundColor": "#f4efe6",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/add-entry/index",
+      "style": {
+        "navigationBarTitleText": "New Entry",
+        "navigationBarBackgroundColor": "#f4efe6",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/categories/index",
+      "style": {
+        "navigationBarTitleText": "Categories",
+        "navigationBarBackgroundColor": "#f4efe6",
+        "navigationBarTextStyle": "black"
+      }
+    }
+  ],
+  "globalStyle": {
+    "backgroundColor": "#f4efe6",
+    "navigationBarBackgroundColor": "#f4efe6",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Family Ledger"
+  },
+  "tabBar": {
+    "color": "#8a7560",
+    "selectedColor": "#d97706",
+    "backgroundColor": "#fffaf3",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "Home"
+      },
+      {
+        "pagePath": "pages/ledger/index",
+        "text": "Ledger"
+      },
+      {
+        "pagePath": "pages/stats/index",
+        "text": "Stats"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "Profile"
+      }
+    ]
+  }
+}
